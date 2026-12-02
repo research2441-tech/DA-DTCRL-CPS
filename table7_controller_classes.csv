@@ -1,0 +1,10 @@
+criterion,PI,Fuzzy,ANN,Predictive,Deep RL,DA-DTCRL-CPS
+Adaptive operating-condition response,Limited,Moderate,Moderate,Moderate,High,Very high
+Difficulty-dependent prioritization,No,No,No,No,No,Yes
+Distributional return representation,No,No,No,No,No,Yes
+Twin-critic evaluation,No,No,No,No,Partial,Yes
+Predictive constraint enforcement,No,No,No,Yes,No,Yes
+Switching-energy objective,Limited,Limited,Moderate,Yes,Moderate,Explicit
+Unseen-condition evaluation,Limited,Limited,Moderate,Moderate,High,High
+FFT-based harmonic assessment,Yes,Yes,Yes,Yes,Yes,Yes
+Real-time HIL validation,Possible,Possible,Possible,Possible,Possible,Implemented

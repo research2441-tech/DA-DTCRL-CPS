@@ -1,0 +1,7 @@
+controller,switching_energy_change_percent_vs_predictive,switching_events,peak_current_stress_A,recovery_time_ms,inference_control_latency_us
+PI control,8.4,18460,31.8,52.7,21
+Fuzzy control,4.1,17920,30.6,47.9,28
+ANN control,-8.6,16870,29.7,43.8,34
+Predictive control,0.0,16240,28.9,39.6,41
+Conventional deep RL,-17.9,14980,28.1,35.8,47
+Proposed DA-DTCRL-CPS,-27.6,13910,26.8,30.8,53

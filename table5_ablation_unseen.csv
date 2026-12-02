@@ -1,0 +1,7 @@
+configuration,thd_percent,power_factor,compensation_accuracy_percent,switching_energy_change_percent,recovery_time_ms
+Without difficulty estimator,2.63,0.985,94.8,-18.2,39.7
+Without distributional learning,2.48,0.987,95.2,-20.1,37.6
+Single-critic learning,2.37,0.988,95.8,-21.4,35.9
+Without predictive constraints,2.31,0.989,96.0,-29.8,34.2
+Complete DA-DTCRL-CPS,2.07,0.993,97.4,-27.6,30.8
+Unseen-condition test,2.19,0.991,96.7,-25.8,33.1

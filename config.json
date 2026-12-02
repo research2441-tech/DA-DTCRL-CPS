@@ -1,0 +1,124 @@
+{
+  "system": {
+    "grid_voltage_ll_rms_V": 400.0,
+    "grid_frequency_Hz": 50.0,
+    "pv_rated_power_W": 20000.0,
+    "dc_link_reference_V": 700.0,
+    "converter_rating_VA": 25000.0,
+    "switching_frequency_Hz": 10000.0,
+    "control_sampling_interval_s": 0.0001,
+    "filter_inductance_H": 0.006,
+    "filter_resistance_ohm": 0.1,
+    "dc_link_capacitance_F": 0.0022,
+    "converter_current_limit_A": 80.0,
+    "dc_link_min_V": 620.0,
+    "dc_link_max_V": 780.0,
+    "max_leg_transitions_per_sample": 2,
+    "loss_fraction": 0.01,
+    "switching_ref_voltage_V": 700.0,
+    "switching_ref_current_A": 36.0
+  },
+  "predictive": {
+    "horizon_steps": 3,
+    "objective_scale": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.02
+    ],
+    "_note": "objective_scale rescales the five normalised terms of phi so that equal priorities give comparable contributions"
+  },
+  "learning": {
+    "tcn_window_samples": 20,
+    "tcn_kernel": 3,
+    "tcn_layers": 4,
+    "tcn_channels": 32,
+    "feature_dim": 64,
+    "hidden_dim": 128,
+    "n_quantiles": 25,
+    "huber_kappa": 1.0,
+    "replay_memory": 100000,
+    "batch_size": 256,
+    "learning_rate": 0.0003,
+    "discount_factor": 0.99,
+    "target_tau": 0.005,
+    "actor_delay": 2,
+    "training_episodes": 1500,
+    "priority_update_interval_steps": 100,
+    "exploration_noise": 0.3,
+    "episode_length_s": 0.4
+  },
+  "difficulty": {
+    "indicator_names": [
+      "current_distortion",
+      "dc_link_deviation",
+      "pv_variation",
+      "load_variation",
+      "phase_imbalance",
+      "switching_activity"
+    ],
+    "weights": [
+      0.2,
+      0.2,
+      0.15,
+      0.15,
+      0.15,
+      0.15
+    ],
+    "nominal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1
+    ],
+    "limit": [
+      0.15,
+      0.08,
+      0.5,
+      0.5,
+      0.3,
+      0.9
+    ]
+  },
+  "reward": {
+    "objective_names": [
+      "harmonic",
+      "reactive",
+      "dc_link",
+      "transient",
+      "switching_energy"
+    ],
+    "w_low_difficulty": [
+      0.25,
+      0.15,
+      0.15,
+      0.1,
+      0.35
+    ],
+    "w_high_difficulty": [
+      0.3,
+      0.15,
+      0.25,
+      0.25,
+      0.05
+    ],
+    "constraint_penalty": 5.0,
+    "reward_scale": 10.0
+  },
+  "metrics": {
+    "recovery_tolerance": 0.25,
+    "recovery_hold_s": 0.005,
+    "fft_max_order": 40,
+    "_note": "recovery band = pre-disturbance tracking-error level x (1 + recovery_tolerance); hold time recovery_hold_s"
+  },
+  "evaluation": {
+    "repetitions": 30,
+    "seed": 2026
+  },
+  "opal_rt": {
+    "execution_step_s": 0.0001
+  }
+}

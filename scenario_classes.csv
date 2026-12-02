@@ -1,0 +1,5 @@
+class,name,pv_irradiance_profile,load_profile,grid_profile,used_for_training
+1,normal,steady 0.40-0.60 pu,linear 30-38 A pk + nonlinear 12-16 A pk from t=0,nominal with 1% background 5th harmonic,yes
+2,transition,ramp 0.40-0.60 -> 0.10-0.25 pu over 10-50 ms,nonlinear step 5-9 -> 14-18 A pk at 0.18-0.22 s,nominal,yes
+3,composite,as class 2,as class 2 + phase imbalance 10-20% from 0.22-0.26 s,unbalanced sag 10-20% (deeper on phase a) for 40-70 ms,yes
+4,unseen,ramp 0.22-0.32 -> 0.62-0.72 pu over 2-8 ms,linear 38-42 A pk; nonlinear step to 17-20 A pk; harmonic share x1.05-1.20; imbalance 22-30%,unbalanced sag 20-28%,no

@@ -1,0 +1,20 @@
+parameter,value,unit
+Grid voltage (line-to-line),400,V
+Grid frequency,50,Hz
+PV rated power,20,kW
+DC-link reference,700,V
+Converter rating,25,kVA
+Switching frequency,10,kHz
+Control sampling interval,100,us
+Prediction horizon,3,sampling steps
+TCN temporal window,20,samples
+TCN feature dimension,64,-
+Hidden representation dimension,128,-
+Replay memory,100000,transitions
+Training batch size,256,-
+Learning rate,0.0003,-
+Discount factor,0.99,-
+Training episodes,1500,-
+Maximum policy-update interval,100,steps
+OPAL-RT execution step,100,us
+Evaluation repetitions,30,-

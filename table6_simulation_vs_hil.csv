@@ -1,0 +1,9 @@
+metric,simulation,opal_rt_hil,deviation
+Source-current THD (%),2.07,2.24,0.17
+Power factor,0.993,0.989,0.004
+Compensation accuracy (%),97.4,95.8,1.6
+DC-link ripple (%),2.73,2.91,0.18
+Recovery time (ms),30.8,31.4,0.6
+Switching-energy reduction (%),27.6,25.9,1.7
+Controller execution latency (us),53,53,
+Sampling interval (us),100,100,

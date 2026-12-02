@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this software deposit."
+title: "DA-DTCRL-CPS: Energy-Efficient Difficulty-Aware Distributional Deep Reinforcement Learning for Renewable-Integrated Power-Quality Control (code and data)"
+version: 0.0.1
+license: MIT
+date-released: 2026-12-02
+authors:
+  - family-names: Jain
+    given-names: T.
+  - family-names: Srikanth
+    given-names: K.
+  - family-names: Arumugam
+    given-names: S.
+  - family-names: Murtyr
+    given-names: K. N.
+  - family-names: Renuka
+    given-names: S.
+  - family-names: Babu
+    given-names: J. S.
+  - family-names: Rajaram
+    given-names: A.
+  - family-names: Ravibabu
+    given-names: Manikandan
+keywords: [power quality, renewable grids, distributional reinforcement learning, twin critic, model predictive control, hardware-in-the-loop]

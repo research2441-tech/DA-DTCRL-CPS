@@ -1,0 +1,11 @@
+{
+  "title": "DA-DTCRL-CPS: code and data for Energy-Efficient Difficulty-Aware Distributional Deep Reinforcement Learning for Renewable-Integrated Power-Quality Control",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Jain, T."}, {"name": "Srikanth, K."}, {"name": "Arumugam, S."}, {"name": "Murtyr, K. N."},
+    {"name": "Renuka, S."}, {"name": "Babu, J. S."}, {"name": "Rajaram, A."}, {"name": "Ravibabu, Manikandan"}
+  ],
+  "keywords": ["power quality", "renewable grids", "distributional reinforcement learning", "predictive switching", "OPAL-RT"],
+  "description": "Python reference implementation of DA-DTCRL-CPS (temporal convolutional encoder, difficulty estimator, distributional twin-critic learner, constrained predictive switching), baseline controllers, metric scripts, scenario generator, model and training parameters, and the source data behind the result tables and figures of the article submitted to the International Journal of Ambient Energy."
+}
